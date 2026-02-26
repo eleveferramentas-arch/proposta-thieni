@@ -1,0 +1,1954 @@
+/* Global Styles */
+:root {
+    --primary-color: #F35E18;
+    --bg-color: #050505;
+    --text-color: #ffffff;
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    overflow: hidden;
+    /* Hide scrollbars */
+    height: 100vh;
+}
+
+#main-container {
+    width: 100%;
+    height: 100%;
+    transition: transform 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+    /* Smooth eased transition */
+}
+
+/* Global Background */
+#global-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+    background-color: var(--bg-color);
+}
+
+.bg-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 120%;
+    /* Slightly larger for movement */
+    height: 120%;
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    opacity: 0.05;
+    filter: grayscale(100%);
+    mix-blend-mode: overlay;
+    animation: zoomInBg 20s infinite alternate ease-in-out;
+}
+
+.bg-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes zoomInBg {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+/* Slide 01: Hero */
+#hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* Left align */
+    position: relative;
+    text-align: left;
+    padding-left: 10%;
+    /* Add some padding from left */
+    background-image: url('back1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* Ensure text is readable if image is bright, though it looks dark */
+}
+
+/* Ensure global background doesn't interfere too much, maybe hide it for hero or overlay? */
+/* The user asked for "back1.png" as background. */
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 5rem;
+    /* Larger based on image */
+    line-height: 0.9;
+    letter-spacing: -2px;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: #cccccc;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+/* New Scroll Indicator (Pill style) */
+.scroll-indicator-pill {
+    position: absolute;
+    bottom: 50px;
+    left: 10%;
+    /* Align with text padding */
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.scroll-indicator-pill:hover {
+    opacity: 0.8;
+}
+
+.pill-outline {
+    width: 24px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding-top: 6px;
+}
+
+.pill-dot {
+    width: 4px;
+    height: 8px;
+    /* Slightly longer dot */
+    background-color: #fff;
+    border-radius: 2px;
+    animation: scrollPill 1.5s infinite;
+}
+
+@keyframes scrollPill {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(15px);
+        opacity: 0;
+    }
+}
+
+.scroll-text {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* Slide 02: Authority Split */
+#authority {
+    min-height: 100vh;
+    background-color: transparent;
+    /* Let global bg show through */
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+}
+
+.split-container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    width: 100%;
+    max-width: 1600px;
+    /* Wider to accommodate team grid */
+    margin: 0 auto;
+    height: 100vh;
+}
+
+/* Leader Column */
+.leader-col {
+    position: relative;
+    /* padding: 40px; Remove padding to let image fill */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    height: 100%;
+}
+
+.leader-media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.leader-img,
+.leader-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.5s ease;
+}
+
+.leader-video {
+    opacity: 0;
+    /* Hidden by default */
+    z-index: 1;
+}
+
+/* Show video on hover (handled by JS for play/pause but CSS for visibility) */
+.leader-col:hover .leader-video {
+    opacity: 1;
+}
+
+/* Gradient Fade for Legibility */
+.leader-media::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 1) 0%, transparent 100%);
+    z-index: 2;
+    /* Above video */
+    pointer-events: none;
+}
+
+.leader-overlay {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    z-index: 3;
+    /* Above gradient */
+    border-left: 4px solid var(--primary-color);
+    padding-left: 20px;
+    pointer-events: none;
+    /* Let hover pass through to container */
+}
+
+.leader-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3.5rem;
+    /* Large */
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.leader-role {
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.leader-desc {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* Team Column */
+.team-col {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Removed duplicate team-grid and team-card styles */
+
+.team-card img,
+.team-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.3s ease;
+}
+
+.team-card img {
+    filter: grayscale(100%);
+    z-index: 1;
+}
+
+.team-card video {
+    z-index: 0;
+    /* Behind image initially */
+    opacity: 0;
+}
+
+/* Hover State for Team Card */
+.team-card:hover img {
+    opacity: 0;
+    /* Hide image to show video */
+}
+
+.team-card:hover video {
+    opacity: 1;
+    z-index: 2;
+    /* Bring to front */
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95), transparent);
+    /* Gradient overlay */
+    backdrop-filter: none;
+    border-top: none;
+    transform: translateY(0);
+    /* Always visible */
+    z-index: 3;
+    pointer-events: none;
+}
+
+.card-info h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+    color: #fff;
+}
+
+.card-info p {
+    font-size: 0.75rem;
+    /* Smaller role text */
+    color: var(--primary-color);
+    /* Orange role */
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 Columns for 4:5 ratio */
+    gap: 15px;
+    /* Slightly tighter gap */
+    width: 100%;
+    max-width: 1100px;
+    /* Wider container to accommodate 3 cols */
+}
+
+.team-card {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    /* Portrait ratio */
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    background-color: #111;
+}
+
+.team-card img,
+.team-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.3s ease;
+}
+
+.team-card img {
+    filter: grayscale(100%);
+    z-index: 1;
+}
+
+.team-card video {
+    z-index: 0;
+    /* Behind image initially */
+    opacity: 0;
+}
+
+/* Hover State for Team Card */
+.team-card:hover img {
+    opacity: 0;
+    /* Hide image to show video */
+}
+
+.team-card:hover video {
+    opacity: 1;
+    z-index: 2;
+    /* Bring to front */
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95), transparent);
+    /* Gradient overlay */
+    backdrop-filter: none;
+    border-top: none;
+    transform: translateY(0);
+    /* Always visible */
+    z-index: 3;
+    pointer-events: none;
+}
+
+.card-info h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+    color: #fff;
+}
+
+.card-info p {
+    font-size: 0.75rem;
+    /* Smaller role text */
+    color: var(--primary-color);
+    /* Orange role */
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .split-container {
+        grid-template-columns: 1fr;
+        height: auto;
+        overflow-y: auto;
+        /* Allow scroll within slide if content too tall */
+    }
+
+    .leader-col {
+        height: 60vh;
+        min-height: 400px;
+    }
+
+    .team-col {
+        padding: 20px;
+        height: auto;
+        /* Allow natural height */
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        /* Stack on mobile */
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Slide 03: Transformation Journey */
+#transformation {
+    min-height: 100vh;
+    background-color: transparent;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+}
+
+.trans-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 100vh;
+    padding: 0 40px;
+}
+
+/* Text Column */
+.trans-text-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 40px;
+}
+
+.trans-headline {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 4rem;
+    line-height: 0.9;
+    color: #fff;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.trans-desc-wrapper {
+    position: relative;
+    height: 150px;
+    /* Allocated space for text transition */
+}
+
+.trans-desc {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.trans-desc.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.trans-state {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #888;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.trans-state.highlight {
+    color: var(--primary-color);
+}
+
+.trans-desc p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ccc;
+    max-width: 500px;
+}
+
+/* Mockup Column */
+.trans-mockup-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.phone-mockup {
+    width: 320px;
+    /* Approx phone width */
+    height: 640px;
+    /* Approx phone height aspect ratio 9:18 approx */
+    position: relative;
+    border-radius: 40px;
+    overflow: hidden;
+    /* Minimalist border */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    background: #000;
+}
+
+/* Glow Effect */
+.glow-effect {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(243, 94, 24, 0.4) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.phone-mockup.glowing .glow-effect {
+    opacity: 1;
+}
+
+.img-before {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.img-after-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    /* Initial state starts at top, height grows downwards */
+    overflow: hidden;
+    z-index: 2;
+    transition: height 0.1s linear;
+    /* Smooth follow */
+    border-bottom: 2px solid var(--primary-color);
+    /* The scanner line */
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.img-after {
+    height: 640px;
+    /* Fixed height to match container */
+    width: 320px;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .trans-container {
+        grid-template-columns: 1fr;
+        height: auto;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .trans-text-col {
+        padding-right: 0;
+        margin-bottom: 40px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .trans-headline {
+        font-size: 2.5rem;
+    }
+}
+
+
+/* Slide 04: The Manifesto (Z-Axis) */
+#manifesto {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+    /* Start pure black */
+    perspective: 1000px;
+    /* Enable 3D space */
+}
+
+/* Z-Axis Container */
+.manifesto-z-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+    z-index: 2;
+    pointer-events: none;
+    /* Let clicks pass through if needed, though mostly visual */
+}
+
+.z-phrase-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+}
+
+.z-phrase {
+    position: absolute;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    max-width: 900px;
+    padding: 0 40px;
+    opacity: 0;
+    transform: translateZ(-1000px);
+    /* Start far away */
+    transition: transform 1.5s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 1.5s ease, filter 1.5s ease;
+    will-change: transform, opacity, filter;
+}
+
+/* States for Z-Axis Animation */
+.z-phrase.incoming {
+    opacity: 0;
+    transform: translateZ(-500px);
+    filter: blur(10px);
+}
+
+.z-phrase.active {
+    opacity: 1;
+    transform: translateZ(0);
+    /* Center Stage */
+    filter: blur(0);
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+.z-phrase.outgoing {
+    opacity: 0;
+    transform: translateZ(500px);
+    /* Fly towards camera/past */
+    filter: blur(20px);
+}
+
+.phrase-2 {
+    font-size: 3rem;
+    /* Emphasis */
+    font-weight: 900;
+}
+
+.phrase-3 {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+/* Climax Layer (Refined for Levitation) */
+.climax-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.climax-layer.revealed {
+    opacity: 1;
+    visibility: visible;
+}
+
+.video-bg-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.manifesto-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(8px) brightness(0.4);
+    /* Heavier cinematic blur and darkness */
+    transform: scale(1);
+    transition: transform 3s ease-out;
+}
+
+.climax-layer.revealed .manifesto-video {
+    transform: scale(1.05);
+    /* Slow zoom in */
+}
+
+.manifesto-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    /* 85% opacity */
+    z-index: 1;
+}
+
+/* Product Reveal Container */
+.product-reveal-container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    transform: translateY(100vh);
+    /* Start below screen */
+    transition: transform 1.5s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.climax-layer.revealed .product-reveal-container {
+    transform: translateY(0);
+    /* Slide up to center */
+}
+
+/* Product Levitation */
+@keyframes levitate {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.product-image {
+    max-height: 50vh;
+    /* Adjust based on image aspect ratio */
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 40px;
+    filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.8));
+}
+
+.product-image.floating {
+    animation: levitate 6s ease-in-out infinite;
+}
+
+/* Product Glow Pulse */
+@keyframes glowPulse {
+    0% {
+        opacity: 0.3;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    50% {
+        opacity: 0.6;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    100% {
+        opacity: 0.3;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+.product-glow {
+    position: absolute;
+    top: 40%;
+    /* Behind image roughly */
+    left: 50%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, var(--primary-color) 0%, transparent 70%);
+    opacity: 0;
+    filter: blur(60px);
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    transition: opacity 2s ease;
+}
+
+.climax-layer.revealed .product-glow {
+    animation: glowPulse 6s ease-in-out infinite;
+}
+
+/* Typography (No Cards) */
+.climax-typography {
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease 1s, transform 1s ease 1s;
+    /* Delay for after product slide up */
+}
+
+.climax-layer.revealed .climax-typography {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.climax-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3rem;
+    /* Larger */
+    line-height: 1.1;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.climax-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    /* Light */
+    font-size: 1.2rem;
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto;
+    letter-spacing: 2px;
+    /* Elegant spacing */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .z-phrase {
+        font-size: 1.5rem;
+    }
+
+    .phrase-2 {
+        font-size: 2rem;
+    }
+
+    .climax-title {
+        font-size: 2rem;
+    }
+
+    .product-image {
+        max-height: 40vh;
+    }
+}
+
+/* Slide 05: The Weight of Chaos */
+#chaos {
+    width: 100%;
+    height: 100vh;
+    background-color: #050505;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.chaos-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.mosaic-layer {
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 120%;
+    height: 120%;
+    background-image: url('ale.png'), url('foto-vini.png'), url('arthur.png');
+    /* Placeholder mosaic */
+    background-size: cover;
+    background-position: center;
+    filter: blur(20px) grayscale(100%);
+    opacity: 0.15;
+}
+
+.chaos-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(5, 5, 5, 0.8) 0%, #050505 100%);
+}
+
+.chaos-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+    transition: opacity 1s ease;
+}
+
+.chaos-headline {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 2.5rem;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    /* Initial State for Step 0 */
+    transform: scale(1.5);
+    transform-origin: center center;
+    transition: transform 1s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 1s ease;
+}
+
+.chaos-headline.minimized {
+    transform: scale(1) translateY(0);
+    /* Normal position */
+}
+
+/* Bento Grid */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 20px;
+    width: 100%;
+}
+
+/* Asymmetric Layout */
+.item-time {
+    grid-column: span 2;
+}
+
+.item-cost {
+    grid-column: span 1;
+}
+
+.item-quality {
+    grid-column: span 1;
+}
+
+.item-results {
+    grid-column: span 1;
+}
+
+.item-management {
+    grid-column: span 3;
+}
+
+.bento-item {
+    position: relative;
+    display: block;
+    height: 100%;
+    opacity: 0;
+    /* Hidden initially */
+    transform: translateY(50px);
+    /* Start slightly below */
+    transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.bento-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.bento-inner {
+    width: 100%;
+    height: 100%;
+    background: #111;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    /* Frosted glass border */
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 25px;
+    /* Slightly reduced padding */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+    /* Prevent spill */
+    /* Red-ish reflection simulation */
+    box-shadow: inset 0 0 40px rgba(200, 50, 50, 0.02);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+    /* Float Animation */
+    animation: floatChaos 6s ease-in-out infinite;
+}
+
+/* Float Delay Stagger */
+.bento-item:nth-child(1) .bento-inner {
+    animation-delay: 0s;
+}
+
+.bento-item:nth-child(2) .bento-inner {
+    animation-delay: 1.2s;
+}
+
+.bento-item:nth-child(3) .bento-inner {
+    animation-delay: 2.5s;
+}
+
+.bento-item:nth-child(4) .bento-inner {
+    animation-delay: 0.5s;
+}
+
+.bento-item:nth-child(5) .bento-inner {
+    animation-delay: 1.8s;
+}
+
+@keyframes floatChaos {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Hover Effects */
+.bento-item:hover .bento-inner {
+    transform: scale(1.02) translateY(-8px);
+    /* Override animation transform temporarily */
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0 0 40px rgba(255, 50, 50, 0.05), 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+.bento-icon {
+    font-size: 1.8rem;
+    /* Slightly smaller */
+    margin-bottom: 10px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.bento-item:hover .bento-icon {
+    filter: grayscale(0%);
+}
+
+.bento-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    /* Adjusted for better fit */
+    color: #eee;
+    margin-bottom: 8px;
+    transition: text-shadow 0.3s ease;
+    line-height: 1.2;
+}
+
+.bento-item:hover .bento-title {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.bento-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 0.85rem;
+    /* Smaller for overflow prevent */
+    color: #888;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    /* Limit lines */
+    line-clamp: 4;
+    -webkit-box-orient: vertical;
+}
+
+/* Fall Animation Class - used for final exit */
+.bento-item.falling {
+    transform: translateY(100vh) rotate(5deg) !important;
+    opacity: 0 !important;
+    transition: transform 1s cubic-bezier(0.5, 0, 1, 0.5), opacity 1s ease;
+}
+
+/* Bento Grid */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 20px;
+    width: 100%;
+}
+
+/* Asymmetric Layout */
+.item-time {
+    grid-column: span 2;
+}
+
+.item-cost {
+    grid-column: span 1;
+}
+
+.item-quality {
+    grid-column: span 1;
+}
+
+.item-results {
+    grid-column: span 1;
+}
+
+.item-management {
+    grid-column: span 3;
+}
+
+.bento-item {
+    position: relative;
+    /* Visuals moved to inner to allow independent GSAP transform on parent */
+    display: block;
+    height: 100%;
+}
+
+.bento-inner {
+    width: 100%;
+    height: 100%;
+    background: #111;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    /* Frosted glass border */
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+    /* Red-ish reflection simulation */
+    box-shadow: inset 0 0 40px rgba(200, 50, 50, 0.02);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+    /* Float Animation */
+    animation: floatChaos 6s ease-in-out infinite;
+}
+
+.bento-item:nth-child(1) .bento-inner {
+    animation-delay: 0s;
+}
+
+.bento-item:nth-child(2) .bento-inner {
+    animation-delay: 1.2s;
+}
+
+.bento-item:nth-child(3) .bento-inner {
+    animation-delay: 2.5s;
+}
+
+.bento-item:nth-child(4) .bento-inner {
+    animation-delay: 0.5s;
+}
+
+.bento-item:nth-child(5) .bento-inner {
+    animation-delay: 1.8s;
+}
+
+@keyframes floatChaos {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Hover Effects */
+.bento-item:hover .bento-inner {
+    transform: scale(1.02) translateY(-8px);
+    /* Override animation transform temporarily */
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0 0 40px rgba(255, 50, 50, 0.05), 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+.bento-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.bento-item:hover .bento-icon {
+    filter: grayscale(0%);
+}
+
+.bento-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #eee;
+    margin-bottom: 10px;
+    transition: text-shadow 0.3s ease;
+}
+
+.bento-item:hover .bento-title {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.bento-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: #888;
+    line-height: 1.5;
+}
+
+/* Fall Animation Class - Kept as fallback/noop */
+.bento-item.falling {
+    opacity: 0 !important;
+}
+
+/* Climax Question */
+.chaos-climax {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    /* Higher Z-index to ensure visibility */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(5, 5, 5, 0.95) 0%, #050505 100%);
+    /* slight backdrop to ensure contrast */
+}
+
+/* We don't need .revealed class anymore as GSAP handles autoAlpha */
+
+.final-question {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.q-line {
+    display: block;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #fff;
+    opacity: 0;
+    /* Hidden for GSAP stagger */
+    transform: translateY(20px);
+    line-height: 1.2;
+}
+
+.q-line.emphasis {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.q-line.small {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #888;
+    margin-top: 20px;
+}
+
+.q-line.brand {
+    font-size: 4rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    text-shadow: 0 0 60px rgba(243, 94, 24, 0.6);
+    letter-spacing: -2px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .item-time,
+    .item-cost,
+    .item-quality,
+    .item-results,
+    .item-management {
+        grid-column: span 1;
+    }
+
+    .item-management {
+        grid-column: span 2;
+    }
+
+    .q-line.emphasis {
+        font-size: 2.5rem;
+    }
+
+    .q-line.brand {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .bento-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .chaos-headline {
+        font-size: 1.8rem;
+    }
+
+    .q-line {
+        font-size: 1.5rem;
+    }
+
+    .q-line.emphasis {
+        font-size: 2rem;
+    }
+
+    .q-line.brand {
+        font-size: 2.5rem;
+    }
+}
+
+/* Slide 06: A Nossa Solução (Focus Scroll) - Refined Layout */
+/* Slide 06: A Nossa Solução (Focus Scroll) - STRICT LAYOUT */
+#solution {
+    background-color: #050505;
+    position: relative;
+    width: 100vw;
+    max-width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    /* Critical Containment */
+    box-sizing: border-box;
+}
+
+.solution-container {
+    display: grid;
+    grid-template-columns: 3.5fr 6fr;
+    /* User requested 3.5fr 6fr */
+    gap: 5vw;
+    width: 100%;
+    height: 100%;
+    padding: 0 5vw;
+    /* Lateral Padding 5vw */
+    box-sizing: border-box;
+    align-items: flex-start;
+    /* Ensure sticky works by not stretching height implicitly if not needed */
+}
+
+/* Left Column (Sticky) */
+.solution-left {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 5;
+    height: auto;
+    min-height: 100vh;
+    /* Ensure full height for sticky centering */
+}
+
+/* Navigation Controls */
+.solution-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.nav-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+    transform: scale(1.1);
+}
+
+.nav-counter {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    min-width: 80px;
+    justify-content: center;
+}
+
+.nav-divider {
+    color: rgba(255, 255, 255, 0.3);
+    font-weight: 400;
+}
+
+.nav-total {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.solution-headline {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    /* User requested Clamp and unbreakable line */
+    font-size: clamp(2rem, 3.5vw, 4rem);
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    letter-spacing: -1.5px;
+    word-break: normal;
+}
+
+.solution-headline .highlight {
+    color: var(--primary-color);
+    /* Optional contrast */
+    white-space: nowrap;
+    /* Prevent slicing */
+    display: inline-block;
+    /* Helps with transforms/containment */
+}
+
+.solution-sub {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: clamp(0.9rem, 1vw, 1.2rem);
+    color: #888;
+    line-height: 1.6;
+    max-width: 90%;
+}
+
+/* Right Column (Scroll List) */
+.solution-right {
+    height: 100vh;
+    overflow: hidden;
+    /* GSAP controls scroll inside */
+    position: relative;
+    width: 100%;
+    /* Gradient Masks */
+    mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+}
+
+.solution-list {
+    padding-top: 40vh;
+    /* Center start */
+    padding-bottom: 60vh;
+    /* Generous padding bottom */
+    display: flex;
+    flex-direction: column;
+}
+
+.solution-item {
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    /* Inactive State */
+    opacity: 0.2;
+    transform: scale(0.95);
+    transform-origin: left center;
+    transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.5s ease;
+    cursor: pointer;
+}
+
+.solution-item.active {
+    opacity: 1;
+    transform: scale(1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.s-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.8rem, 2.5vw, 3rem);
+    color: #fff;
+    margin-bottom: 10px;
+    transition: all 0.5s ease;
+}
+
+.solution-item.active .s-title {
+    color: #fff;
+    text-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+}
+
+/* Accordion Animation (Amortecimento) */
+.s-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: #bbb;
+    line-height: 1.5;
+    max-width: 95%;
+
+    /* Default State: Collapsed */
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    margin-top: 0;
+
+    /* Smooth Transition */
+    transition: height 0.5s cubic-bezier(0.25, 1, 0.5, 1),
+        opacity 0.5s ease 0.1s,
+        margin 0.5s ease;
+}
+
+.solution-item.active .s-desc {
+    height: auto;
+    /* Fallback */
+    /* If height auto is choppy, we can rely on GSAP or max-height */
+    /* Let's use max-height technique as it is pure CSS safe */
+}
+
+/* Redeclare for override if needed, but actually let's use max-height for smoothness */
+.s-desc {
+    height: auto;
+    max-height: 0;
+}
+
+.solution-item.active .s-desc {
+    max-height: 300px;
+    /* Safe limit for description */
+    opacity: 1;
+    margin-top: 15px;
+}
+
+/* Slide 07: The Value Anchor */
+#anchor {
+    min-height: 100vh;
+    background-color: #050505;
+    /* Deep Dark Mode */
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anchor-container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 100vh;
+    padding: 0 40px;
+    align-items: center;
+}
+
+/* Left Column: Operational Load */
+/* --- Slide 07: Value Anchor (Batch Mode) --- */
+#anchor {
+    background-color: #050505;
+    z-index: 10;
+    position: relative;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anchor-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* 50/50 split */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    height: 100vh;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left Column */
+.anchor-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.anchor-headline {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3.5rem;
+    line-height: 1;
+    color: #fff;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.anchor-sub {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #888;
+    margin-bottom: 4rem;
+    max-width: 480px;
+}
+
+.anchor-sub strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+.anchor-prompt {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.blink-icon {
+    animation: blink 1.5s infinite;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+/* Right Column: Bank Statement Card */
+.anchor-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bank-statement-card {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 0;
+    overflow: hidden;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.statement-header {
+    background: #1a1a1a;
+    padding: 20px;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.statement-header h3 {
+    font-size: 0.8rem;
+    color: #888;
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.date-badge {
+    background: #333;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.statement-body {
+    height: 380px;
+    /* Fixed height for scrolling */
+    background: #0f0f0f;
+    overflow-y: hidden;
+    /* Programmatic scroll only */
+    position: relative;
+    padding: 20px;
+}
+
+/* JS injected items */
+.statement-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed #333;
+    font-size: 0.9rem;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.statement-item:last-child {
+    border-bottom: none;
+}
+
+.statement-item .name {
+    color: #ccc;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+}
+
+.statement-item .price {
+    color: #fff;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+}
+
+.statement-footer {
+    background: #1a1a1a;
+    padding: 25px 20px;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-label {
+    color: #666;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.total-wrapper {
+    position: relative;
+}
+
+#statement-total {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.red-strike {
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 0%;
+    /* Animates to 120% */
+    height: 3px;
+    background: #ff3b30;
+    transform: translateY(-50%) rotate(-3deg);
+    transition: width 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    pointer-events: none;
+}
+
+/* Final Message */
+.final-message {
+    margin-top: 30px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.final-message p {
+    color: #888;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.final-message strong {
+    color: #fff;
+    font-size: 1.2rem;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .anchor-container {
+        grid-template-columns: 1fr;
+        height: auto;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+
+    .anchor-left {
+        text-align: center;
+        align-items: center;
+    }
+
+    .anchor-prompt {
+        justify-content: center;
+    }
+
+    .bank-statement-card {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Comercial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Global Background -->
+    <div id="global-bg">
+        <div class="bg-grid">
+            <!-- Images will be injected via CSS or JS, but for simplicity we can put img tags here or use background-images in CSS. Given the requirement for "array of images", I will use img tags for better control over the grid and animation. -->
+            <img src="cliente-1.png" alt="Case 1">
+            <img src="cliente-2.png" alt="Case 2">
+            <img src="cliente-3.png" alt="Case 3">
+            <img src="cliente-4.png" alt="Case 4">
+            <img src="cliente-5.png" alt="Case 5">
+            <img src="cliente-6.png" alt="Case 6">
+            <!-- Repeating to fill grid if necessary, or just these 6 -->
+        </div>
+    </div>
+
+    <div id="main-container">
+        <!-- Slide 01: Hero -->
+        <section id="hero" class="slide">
+            <div class="glass-accent"></div>
+            <div class="hero-content">
+                <h1>
+                    <span class="text-mask"><span class="reveal-text">APRESENTAÇÃO</span></span>
+                    <span class="text-mask"><span class="reveal-text">COMERCIAL</span></span>
+                </h1>
+                <div class="subtitle-wrapper">
+                    <p class="hero-subtitle">ESTÉTICA E PROPÓSITO NO MESMO MOVIMENTO.</p>
+                </div>
+            </div>
+            <div class="scroll-indicator-pill" onclick="nextSlide()">
+                <div class="pill-outline">
+                    <div class="pill-dot"></div>
+                </div>
+                <span class="scroll-text">ROLE PARA DESCOBRIR</span>
+            </div>
+        </section>
+
+        <!-- Slide 02: Authority Split -->
+        <!-- Slide 02: Authority Split (Theatrical Stage) -->
+        <!-- Slide 02: Spatial UI 3.0 (Triad Layout) -->
+        <section id="authority" class="slide">
+
+            <div class="spatial-layout-wrapper">
+
+                <!-- Part 1: Floating Side Menu (Left) -->
+                <div class="spatial-side-menu">
+                    <div class="menu-pill-glass">
+                        <div class="menu-icon active">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <div class="menu-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="menu-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="menu-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                                <rect x="2" y="7" width="20" height="5"></rect>
+                                <line x1="12" y1="22" x2="12" y2="7"></line>
+                                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                            </svg>
+                        </div>
+                        <div class="menu-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 2: Main Dashboard (Center) -->
+                <div class="spatial-dashboard">
+                    <!-- Left Column: Leadership -->
+                    <div class="spatial-column-left">
+                        <div class="spatial-section-header">Liderança</div>
+                        <div class="spatial-hero-card">
+                            <div class="spatial-hero-visual">
+                                <video src="vini.mp4" autoplay loop muted playsinline></video>
+                                <div class="hero-overlay-gradient"></div>
+                            </div>
+                            <div class="spatial-hero-content">
+                                <h2 class="hero-title">VINICIUS</h2>
+                                <p class="hero-role">ESTRATEGISTA CHEFE</p>
+                                <div class="hero-manifesto">
+                                    <p>ENGENHARIA E DADOS.</p>
+                                    <p>CONSTRUÇÃO DE AUTORIDADE.</p>
+                                    <p>RESULTADO PREVISÍVEL.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: The Squad -->
+                    <div class="spatial-column-right">
+                        <div class="spatial-section-header">O Squad</div>
+                        <div class="spatial-squad-grid">
+                            <!-- Team Cards (1-6) -->
+                            <div class="spatial-card" data-video="ale.mp4">
+                                <div class="spatial-media"><img src="ale.png" alt="Alê"><video src="ale.mp4" loop muted
+                                        playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Alê Oliveira</h3>
+                                    <p>VIDEOMAKER</p>
+                                </div>
+                            </div>
+                            <div class="spatial-card" data-video="yan.mp4">
+                                <div class="spatial-media"><img src="yan.png" alt="Yan"><video src="yan.mp4" loop muted
+                                        playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Yan Reis</h3>
+                                    <p>DESIGNER</p>
+                                </div>
+                            </div>
+                            <div class="spatial-card" data-video="arthur.mp4">
+                                <div class="spatial-media"><img src="arthur.png" alt="Arthur"><video src="arthur.mp4"
+                                        loop muted playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Arthur Araujo</h3>
+                                    <p>COPYWRITER</p>
+                                </div>
+                            </div>
+                            <div class="spatial-card" data-video="angelo.mp4">
+                                <div class="spatial-media"><img src="angelo.png" alt="Angelo"><video src="angelo.mp4"
+                                        loop muted playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Angelo</h3>
+                                    <p>TRÁFEGO</p>
+                                </div>
+                            </div>
+                            <div class="spatial-card" data-video="lucas.mp4">
+                                <div class="spatial-media"><img src="lucas.png" alt="Lucas"><video src="lucas.mp4" loop
+                                        muted playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Lucas Cris</h3>
+                                    <p>DIRETOR CRIATIVO</p>
+                                </div>
+                            </div>
+                            <div class="spatial-card" data-video="laura.mp4">
+                                <div class="spatial-media"><img src="laura.png" alt="Laura"><video src="laura.mp4" loop
+                                        muted playsinline></video></div>
+                                <div class="spatial-info">
+                                    <h3>Laura Christina</h3>
+                                    <p>CUSTOMER SUCCESS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 3: Context Card (Right) -->
+                <div class="spatial-side-card">
+                    <div class="side-card-glass">
+                        <div class="spatial-section-header">Recomendados</div>
+                        <div class="recommendation-list">
+                            <div class="rec-item">
+                                <div class="rec-thumb gradient-1"></div>
+                                <div class="rec-info">
+                                    <h4>Fluxo de Caixa</h4>
+                                    <p>Gestão Financeira</p>
+                                </div>
+                            </div>
+                            <div class="rec-item">
+                                <div class="rec-thumb gradient-2"></div>
+                                <div class="rec-info">
+                                    <h4>Tráfego Pago</h4>
+                                    <p>Escala de Vendas</p>
+                                </div>
+                            </div>
+                            <div class="rec-item">
+                                <div class="rec-thumb gradient-3"></div>
+                                <div class="rec-info">
+                                    <h4>Branding</h4>
+                                    <p>Posicionamento</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Slide 03: Transformation Journey -->
+        <section id="transformation" class="slide">
+            <div class="trans-container">
+                <!-- Text Column (Left) -->
+                <div class="trans-text-col">
+                    <h2 class="trans-headline">O FIM DO<br>INVISÍVEL.</h2>
+                    <div class="trans-desc-glass liquid-glass">
+                        <div class="trans-desc before-text active">
+                            <h3 class="trans-state">O CENÁRIO COMUM</h3>
+                            <p>Feed genérico, concorrência por preço e uma imagem que não reflete a sua real capacidade.
+                            </p>
+                        </div>
+                        <div class="trans-desc after-text">
+                            <h3 class="trans-state highlight">O PADRÃO ELEVE</h3>
+                            <p>Direção de arte aplicada, narrativa visual magnética e autoridade que justifica o alto
+                                ticket.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mockup Column (Right) -->
+                <div class="trans-mockup-col">
+                    <div class="iphone-mockup-frame">
+                        <div class="comparison-slider" id="caseSlider">
+                            <!-- Before Image -->
+                            <div class="comparison-image-container before-image">
+                                <img src="mari-antes.jpg" alt="Mari Antes - Amador" draggable="false">
+                                <div class="image-label">Antes</div>
+                            </div>
+
+                            <!-- After Image (Clipped) -->
+                            <div class="comparison-image-container after-image" id="afterImageContainer">
+                                <img src="mari-depois.jpg" alt="Mari Depois - Padrão Eleve" draggable="false">
+                                <div class="image-label highlight">Depois</div>
+                            </div>
+
+                            <!-- Slider Handle -->
+                            <div class="comparison-handle" id="sliderHandle">
+                                <div class="handle-line"></div>
+                                <div class="handle-button">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15 18l-6-6 6-6" />
+                                    </svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 18l6-6-6-6" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 04: The Manifesto (Z-Axis) -->
+        <section id="manifesto" class="slide">
+
+            <!-- Cinematic Background Layer -->
+            <div class="manifesto-bg">
+                <div class="manifesto-bg-image" id="manifestoBgImage"
+                    style="background-image: url('bg-manifesto.png');"></div>
+                <div class="manifesto-bg-overlay"></div>
+            </div>
+
+            <div class="manifesto-z-container">
+                <!-- Phrases for Z-Axis Travel -->
+                <div class="z-phrase-container">
+                    <p class="z-phrase phrase-1">O mercado digital adoeceu. Viciou-se em posts vazios, métricas de
+                        vaidade e concorrência por preço.</p>
+                    <p class="z-phrase phrase-2">Nós decidimos não fazer parte disso.</p>
+                    <p class="z-phrase phrase-3">A Eleve nasceu para unir estética de cinema à precisão estratégica.
+                        Para transformar profissionais excelentes em Marcas de Desejo.</p>
+                </div>
+            </div>
+
+            <!-- Climax Reveal (Hidden initially) -->
+            <div class="climax-layer">
+                <div class="video-bg-container">
+                    <video src="ale.mp4" autoplay loop muted playsinline class="manifesto-video"></video>
+                    <div class="manifesto-overlay"></div>
+                </div>
+
+                <div class="product-reveal-container">
+                    <div class="product-glow"></div>
+
+                    <!-- Apple Liquid Glass Panel -->
+                    <div class="liquid-glass-climax">
+                        <!-- Product escapes the glass box for Z-axis depth -->
+                        <div class="product-image-wrapper">
+                            <img src="pda.png" alt="Programa de Posicionamento de Imagem"
+                                class="product-image floating">
+                        </div>
+
+                        <div class="climax-typography">
+                            <h2 class="climax-title">O PROGRAMA DE<br>POSICIONAMENTO DE IMAGEM</h2>
+                            <p class="climax-subtitle">A metodologia completa para quem troca a pressa pelo legado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 05: The Weight of Chaos -->
+        <section id="chaos" class="slide">
+            <div class="chaos-bg">
+                <div class="chaos-bg-image"></div>
+                <div class="chaos-overlay"></div>
+            </div>
+
+            <div class="chaos-content">
+                <div class="chaos-header-block">
+                    <span class="chaos-badge">A DOR</span>
+                    <h2 class="chaos-headline glitch-title">O CUSTO DE<br>FAZER SOZINHO</h2>
+                    <p class="chaos-subtitle">Enquanto você gasta horas tentando resolver tudo, sua marca perde posição,
+                        relevância e dinheiro.</p>
+                </div>
+
+                <div class="chaos-glass-grid">
+                    <div class="chaos-panel" style="--panel-rotate: -2.2deg; --panel-x: -8px; --panel-y: 12px;">
+                        <span class="panel-icon">⏳</span>
+                        <span class="panel-label">O Ralo de Horas</span>
+                        <span class="panel-stat">20h/semana</span>
+                    </div>
+
+                    <div class="chaos-panel" style="--panel-rotate: 1.5deg; --panel-x: 15px; --panel-y: -8px;">
+                        <span class="panel-icon">💸</span>
+                        <span class="panel-label">A Falsa Economia</span>
+                        <span class="panel-stat">3x mais caro</span>
+                    </div>
+
+                    <div class="chaos-panel" style="--panel-rotate: -0.8deg; --panel-x: -12px; --panel-y: 20px;">
+                        <span class="panel-icon">📉</span>
+                        <span class="panel-label">Síndrome do Amador</span>
+                        <span class="panel-stat">-47% valor</span>
+                    </div>
+
+                    <div class="chaos-panel" style="--panel-rotate: 2.5deg; --panel-x: 8px; --panel-y: -15px;">
+                        <span class="panel-icon">🥀</span>
+                        <span class="panel-label">Ilusão da Vaidade</span>
+                        <span class="panel-stat">R$ 0 em vendas</span>
+                    </div>
+
+                    <div class="chaos-panel" style="--panel-rotate: -1.2deg; --panel-x: -5px; --panel-y: 8px;">
+                        <span class="panel-icon">🤯</span>
+                        <span class="panel-label">Fardo do Controle</span>
+                        <span class="panel-stat">Burnout</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chaos-climax">
+                <!-- Cinematic Background for Climax Question -->
+                <div class="chaos-climax-bg">
+                    <div class="chaos-climax-bg-image" style="background-image: url('bg-chaos-climax.png');"></div>
+                    <div class="chaos-climax-overlay"></div>
+                </div>
+
+                <h2 class="final-question">
+                    <span class="q-line">Você realmente tem</span>
+                    <span class="q-line emphasis">TEMPO e DINHEIRO</span>
+                    <span class="q-line">a perder...</span>
+                    <!-- Spacing -->
+                    <span class="q-line small">para não ter a</span>
+                    <span class="q-line brand">Eleve?</span>
+                </h2>
+            </div>
+        </section>
+
+        <!-- Slide 06: A Nossa Solução (Arsenal Bento Grid) -->
+        <section id="solution" class="slide">
+            <div class="solution-container">
+                <!-- Left Column (Sticky) -->
+                <div class="solution-left">
+                    <h2 class="solution-headline">O ARSENAL DE<br><span class="highlight">POSICIONAMENTO</span></h2>
+                    <p class="solution-sub">Não entregamos peças soltas. Construímos um ecossistema blindado contra a
+                        concorrência.</p>
+                </div>
+
+                <!-- Right Column (Bento Grid) -->
+                <div class="solution-right bento-scroll-area">
+                    <div class="bento-grid">
+
+                        <div class="bento-card bento-span-2">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('cliente-1.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">AUDITORIA DE MÍDIA PAGA</h3>
+                                <p class="bento-desc">Análise cirúrgica e realocação de verba.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('back3.png');"></div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">BENCHMARK</h3>
+                                <p class="bento-desc">Mapeamento e oceanos azuis.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-2 bento-tall">
+                            <div class="bento-image-bg parallax-bg-slow" style="background-image: url('pda.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">PÁGINA DE VENDAS</h3>
+                                <p class="bento-desc">Sua vitrine digital de altíssima conversão.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('cliente-2.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">MAPA ESTRATÉGICO</h3>
+                                <p class="bento-desc">O plano de voo para os próximos 12 meses.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-2">
+                            <div class="bento-image-bg parallax-bg-pan" style="background-image: url('cliente-5.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">COMUNIDADE</h3>
+                                <p class="bento-desc">Transforme pacientes em defensores da marca.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('cliente-6.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">INFLUENCERS</h3>
+                                <p class="bento-desc">Conexões com vozes de autoridade.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-2">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('cliente-4.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">BRANDBOOK</h3>
+                                <p class="bento-desc">O seu DNA visual rigorosamente documentado.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('cliente-3.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">POSICIONAMENTO</h3>
+                                <p class="bento-desc">Manual de comportamento definitivo.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('foto-vini.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">ARQUÉTIPO</h3>
+                                <p class="bento-desc">Engenharia psicológica da sua persona.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-2">
+                            <div class="bento-image-bg parallax-bg-slow" style="background-image: url('ale.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">AUDIOVISUAL (CINEMA)</h3>
+                                <p class="bento-desc">Captação com direção de arte e textura de streaming.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('arthur.png');"></div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">SOCIAL MEDIA</h3>
+                                <p class="bento-desc">Conteúdo tático e intencionalmente coreografado.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('back1.png');"></div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">INFRAESTRUTURA WEB</h3>
+                                <p class="bento-desc">Suas fundações digitais blindadas e ágeis.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-2">
+                            <div class="bento-image-bg parallax-bg" style="background-image: url('lucas.png');"></div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">MANUAL COMUNICAÇÃO</h3>
+                                <p class="bento-desc">Estratégias de copy e atendimento premium.</p>
+                            </div>
+                        </div>
+
+                        <div class="bento-card bento-span-3">
+                            <div class="bento-image-bg parallax-bg-slow" style="background-image: url('yan.png');">
+                            </div>
+                            <div class="bento-glow"></div>
+                            <div class="bento-content">
+                                <h3 class="bento-title">SUPORTE (WHATSAPP)</h3>
+                                <p class="bento-desc">Mesa estratégica com acompanhamento constante.</p>
+                            </div>
+                        </div>
+
+                        <div style="height: 10vh; grid-column: 1 / -1;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 07: The Value Anchor (Batch Mode) -->
+        <section id="anchor" class="slide">
+            <div class="anchor-container">
+                <!-- Left Column: Context -->
+                <div class="anchor-left">
+                    <h2 class="anchor-headline">A CARGA<br>OPERACIONAL</h2>
+                    <p class="anchor-sub">Para internalizar essa estrutura com a mesma qualidade, seu custo
+                        ultrapassaria
+                        <strong>R$ 150.000,00</strong> em salários e encargos.
+                    </p>
+                    <div class="anchor-prompt">
+                        <span class="blink-icon">↓</span> Pressione para calcular
+                    </div>
+                </div>
+
+                <!-- Right Column: Bank Statement -->
+                <div class="anchor-right">
+                    <div class="bank-statement-card">
+                        <div class="statement-header">
+                            <h3>EXTRATO DE INVESTIMENTO</h3>
+                            <div class="date-badge">2026</div>
+                        </div>
+
+                        <!-- Scrollable List -->
+                        <div class="statement-body" id="statement-list">
+                            <!-- Items injected via JS -->
+                        </div>
+
+                        <!-- Footer -->
+                        <div class="statement-footer">
+                            <span class="total-label">TOTAL ANUAL</span>
+                            <div class="total-wrapper">
+                                <span id="statement-total">R$ 0,00</span>
+                                <div class="red-strike"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Final Reveal Message -->
+                    <div class="final-message" id="final-anchor-msg">
+                        <p>Esse é o custo de mercado.</p>
+                        <strong>Não é o seu investimento.</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 08: Timeline (Linha do Tempo) -->
+        <section id="timeline" class="slide">
+            <div class="timeline-container">
+                <!-- Headline -->
+                <div class="timeline-header">
+                    <h2 class="timeline-headline">COMO TRANSFORMAMOS<br><span class="highlight">SEU INVESTIMENTO EM
+                            RESULTADO</span></h2>
+                </div>
+
+                <!-- Timeline Track -->
+                <div class="timeline-track">
+                    <!-- Progress Line -->
+                    <div class="timeline-line">
+                        <div class="timeline-line-progress"></div>
+                    </div>
+
+                    <!-- Node 1 -->
+                    <div class="timeline-node" data-node="0">
+                        <div class="node-time">SEMANA 1-2</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">DIAGNÓSTICO & IMERSÃO</h3>
+                            <p class="node-desc">Entendemos seu momento, mercado e concorrência.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>Mergulhamos no seu universo para mapear forças, fraquezas e oportunidades antes de
+                                qualquer ação.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 2 -->
+                    <div class="timeline-node" data-node="1">
+                        <div class="node-time">MÊS 1</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">AUDITORIA & BENCHMARK</h3>
+                            <p class="node-desc">Mapeamento completo + análise de mídia paga.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>Análise cirúrgica da sua presença digital e dos concorrentes para encontrar oceanos
+                                azuis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 3 -->
+                    <div class="timeline-node" data-node="2">
+                        <div class="node-time">MÊS 2-3</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">BRANDBOOK & POSICIONAMENTO</h3>
+                            <p class="node-desc">DNA visual, arquétipo e guia de comunicação.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>Definimos a alma da sua marca — cores, tipografia, voz e a personalidade que conecta com
+                                o público ideal.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 4 -->
+                    <div class="timeline-node" data-node="3">
+                        <div class="node-time">MÊS 3-4</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">PRODUÇÃO AUDIOVISUAL</h3>
+                            <p class="node-desc">Captação cinema, social media, página de vendas.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>Captação com direção de arte e textura de streaming. Conteúdo editorial e vitrine digital
+                                de alta conversão.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 5 -->
+                    <div class="timeline-node" data-node="4">
+                        <div class="node-time">MÊS 5-8</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">EXECUÇÃO & COMUNIDADE</h3>
+                            <p class="node-desc">Marketing de influencer, estruturação de comunidade.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>Conexões estratégicas com vozes de autoridade e criação de um ecossistema próprio de fãs
+                                e defensores.</p>
+                        </div>
+                    </div>
+
+                    <!-- Node 6 -->
+                    <div class="timeline-node" data-node="5">
+                        <div class="node-time">MÊS 9-12</div>
+                        <div class="node-dot"></div>
+                        <div class="node-content">
+                            <h3 class="node-title">ESCALA & CONSOLIDAÇÃO</h3>
+                            <p class="node-desc">Mapa estratégico em ação, suporte exclusivo, resultados.</p>
+                        </div>
+                        <div class="node-tooltip">
+                            <p>O plano diretor em plena execução. Resultados mensuráveis e suporte dedicado até a
+                                consolidação total.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 09: Cases de Sucesso (Dossiê de Resultados) -->
+        <section id="cases" class="slide">
+            <div class="cases-container" id="casesSlide">
+
+                <!-- Headline -->
+                <div class="cases-header">
+                    <h2 class="cases-headline">O DOSSIÊ DE<br><span class="highlight">RESULTADOS</span></h2>
+                    <p class="cases-sub">Cada card é uma prova. Cada prova é um veredito a seu favor.</p>
+                </div>
+
+                <!-- Dossier Grid 3x2 -->
+                <div class="dossier-grid" id="dossierGrid">
+
+                    <!-- Card 1 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-1.png"
+                        data-title="Prova 01 — Resultado">
+                        <div class="dossier-bg">
+                            <img src="cliente-1.png" alt="Case 1">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: MAPILA</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon whatsapp">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.66C14.25 3.66 16.31 4.5 17.87 6.07C19.42 7.63 20.28 9.71 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.66 12.05 3.66Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Feedback de Venda</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-2.png"
+                        data-title="Prova 02 — Métrica de ROI">
+                        <div class="dossier-bg">
+                            <img src="cliente-2.png" alt="Case 2">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: NYOM</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon chart">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M16,11.78L20.24,4.45L21.97,5.45L16.74,14.5L10.23,10.75L5.46,19H22V21H2V3H4V17.54L9.5,8L16,11.78Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Relatório de ROI</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-3.png"
+                        data-title="Prova 03 — Feedback">
+                        <div class="dossier-bg">
+                            <img src="cliente-3.png" alt="Case 3">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: KELLY GOMES</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon whatsapp">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.66C14.25 3.66 16.31 4.5 17.87 6.07C19.42 7.63 20.28 9.71 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.66 12.05 3.66Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Áudio do Cliente</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-4.png"
+                        data-title="Prova 04 — Resultado">
+                        <div class="dossier-bg">
+                            <img src="cliente-4.png" alt="Case 4">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: MIX ESTOQUE</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon whatsapp">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.66C14.25 3.66 16.31 4.5 17.87 6.07C19.42 7.63 20.28 9.71 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.66 12.05 3.66Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Fechamento</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-5.png"
+                        data-title="Prova 05 — Métricas">
+                        <div class="dossier-bg">
+                            <img src="cliente-5.png" alt="Case 5">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: LENZA</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon chart">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path
+                                        d="M16,11.78L20.24,4.45L21.97,5.45L16.74,14.5L10.23,10.75L5.46,19H22V21H2V3H4V17.54L9.5,8L16,11.78Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Crescimento</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="dossier-card" data-type="image" data-src="cliente-6.png"
+                        data-title="Prova 06 — Depoimento">
+                        <div class="dossier-bg">
+                            <img src="cliente-6.png" alt="Case 6">
+                        </div>
+                        <div class="dossier-overlay"></div>
+                        <div class="dossier-tag">CASE: ARO</div>
+                        <div class="dossier-info">
+                            <div class="dossier-icon play">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                    <path d="M8,5.14V19.14L19,12.14L8,5.14Z" />
+                                </svg>
+                            </div>
+                            <div class="dossier-meta">
+                                <span class="dossier-label">EVIDÊNCIA</span>
+                                <span class="dossier-desc">Depoimento</span>
+                            </div>
+                        </div>
+                        <div class="dossier-action"><span>ABRIR ARQUIVO</span></div>
+                    </div>
+
+                </div>
+
+                <!-- Verdict Control Button -->
+                <div class="verdict-control" id="verdictBtn">
+                    <div class="verdict-dot"></div>
+                    <span>MOSTRAR VEREDITO</span>
+                </div>
+
+                <!-- Verdict Overlay -->
+                <div class="verdict-overlay" id="verdictOverlay">
+                    <h2 class="verdict-question">
+                        VOCÊ AINDA TEM<br>
+                        ALGUMA DÚVIDA DE QUE<br>
+                        <span class="highlight">ENTREGAMOS RESULTADO?</span>
+                    </h2>
+                    <div class="verdict-bar"></div>
+                </div>
+
+                <!-- Proof Modal -->
+                <div class="proof-modal" id="proofModal" aria-hidden="true">
+                    <div class="proof-modal-card">
+                        <div class="proof-modal-topbar">
+                            <div class="proof-modal-title" id="proofModalTitle">Prova</div>
+                            <div class="proof-modal-actions">
+                                <button class="proof-btn primary" id="proofZoomBtn" type="button">Abrir
+                                    Original</button>
+                                <button class="proof-btn" id="proofCloseBtn" type="button">Fechar</button>
+                            </div>
+                        </div>
+                        <div class="proof-modal-content" id="proofModalContent"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Slide 10: Investment Reveal (The Pot of Gold) -->
+        <section id="investment" class="slide stacked-slide">
+            <div class="investment-container">
+                <!-- Ato 1: Header & Tags -->
+                <div class="investment-header">
+                    <h2 class="inv-headline">TUDO ISSO...</h2>
+                    <div class="inv-tags">
+                        <span class="inv-tag">ESTRUTURA</span>
+                        <span class="inv-tag">RESULTADO VALIDADO</span>
+                        <span class="inv-tag">PROVA SOCIAL</span>
+                        <span class="inv-tag">EQUIPE CAPACITADA</span>
+                        <span class="inv-tag">QUALIDADE PREMIUM</span>
+                        <span class="inv-tag">12 MESES</span>
+                    </div>
+                </div>
+
+                <!-- Ato 2: O Card do Preço -->
+                <div class="investment-card pot-of-gold">
+                    <div class="card-border"></div>
+                    <div class="card-glow-center"></div>
+                    <div class="card-content">
+                        <span class="card-label">INVESTIMENTO TOTAL</span>
+                        <div class="price-container">
+                            <span class="currency">R$</span>
+                            <span class="price-value" id="priceValue">62.500</span>
+                        </div>
+                        <div class="installments-box">
+                            <span class="installment-text">OU 12X DE <span class="highlight-gold">R$
+                                    5.208,33</span></span>
+                            <span class="installment-sub">SEM JUROS NO CARTÃO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ato 3: Deal Closer / CTA -->
+                <div class="investment-cta">
+                    <p class="scarcity-text">VAGAS LIMITADAS POR CICLO</p>
+                    <button class="deal-btn neon-orange" id="dealBtn">
+                        <span class="btn-text">INICIAR TRANSFORMAÇÃO</span>
+                        <div class="btn-fill"></div>
+                    </button>
+                    <div class="deal-success-msg" id="dealMsg">PARCERIA CONFIRMADA</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Ancoragem Bônus (Plan B - Scarcity) -->
+        <section id="bonus-anchor" class="slide stacked-slide scarcity-theme">
+            <div class="bonus-container">
+                <div class="bonus-header">
+                    <h2 class="bonus-headline">NÃO DEIXE ESCAPAR</h2>
+                    <p class="bonus-sub">CONDIÇÃO EXCLUSIVA PARA FECHAMENTO IMEDIATO</p>
+                </div>
+
+                <div class="bonus-grid">
+                    <!-- Bonus 1: Site -->
+                    <div class="bonus-card" data-bonus="site">
+                        <div class="bonus-icon manual-pulse">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.05 19.44 4 16.08 4 12C4 11.38 4.08 10.79 4.21 10.21L9 15L11 17V19.93ZM17.9 17.39C17.64 16.8 16.9 16.2 16 16.2H15V13C15 12.45 14.55 12 14 12H8V10H10C10.55 10 11 9.55 11 9V7H13C13.55 7 14 6.55 14 6V4.83C17.41 6.18 19.9 9.25 19.9 13C19.9 14.7 19.2 16.24 17.9 17.39Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="bonus-title">LANDING PAGE</h3>
+                        <p class="bonus-desc">Site Profissional de Alta Conversão</p>
+                        <div class="bonus-check"></div>
+                    </div>
+
+                    <!-- Bonus 2: Mentoria -->
+                    <div class="bonus-card" data-bonus="call">
+                        <div class="bonus-icon manual-pulse delay-1">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M20 10.99C20.2709 11.2644 20.4497 11.609 20.5109 11.9754C20.5721 12.3418 20.5126 12.7118 20.3406 13.0335L19.5306 14.5335C19.3361 14.8967 19.0305 15.1915 18.6653 15.3687L18.6606 15.3735L18.6506 15.3785C16.8906 16.2485 14.9606 16.8285 12.9406 17.0785V19.4985C12.9406 19.7785 12.7206 19.9985 12.4406 19.9985H11.5606C11.428 19.9985 11.3008 19.9458 11.2071 19.8521C11.1133 19.7583 11.0606 19.6311 11.0606 19.4985V17.0785C9.04062 16.8285 7.11063 16.2485 5.35063 15.3785L5.34062 15.3735L5.33562 15.3687C4.97042 15.1915 4.66479 14.8967 4.47031 14.5335L3.66031 13.0335C3.48834 12.7118 3.42885 12.3418 3.49005 11.9754C3.55124 11.609 3.73003 11.2644 4.00094 10.99L5.64062 9.35C5.7335 9.25624 5.86011 9.20313 5.99156 9.20313C6.12302 9.20313 6.24962 9.25624 6.3425 9.35L8.5325 11.54C8.7285 11.736 8.7285 12.052 8.5325 12.248L7.6125 13.168C8.8425 14.198 10.3625 14.868 12.0025 15.078V5.49851C11.4525 5.25851 11.0625 4.70851 11.0625 4.06851C11.0625 3.26851 11.7125 2.61851 12.5125 2.61851C13.3125 2.61851 13.9625 3.26851 13.9625 4.06851C13.9625 4.70851 13.5725 5.25851 13.0225 5.49851V15.078C14.6625 14.868 16.1825 14.198 17.4125 13.168L16.4925 12.248C16.2965 12.052 16.2965 11.736 16.4925 11.54L18.6825 9.35C18.7754 9.25624 18.902 9.20313 19.0334 9.20313C19.1649 9.20313 19.2915 9.25624 19.3844 9.35L20 10.99Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="bonus-title">CALL ESTRATÉGICA</h3>
+                        <p class="bonus-desc">Mentoria 1:1 com Vinicius</p>
+                        <div class="bonus-check"></div>
+                    </div>
+
+                    <!-- Bonus 3: Captação -->
+                    <div class="bonus-card" data-bonus="capture">
+                        <div class="bonus-icon manual-pulse delay-2">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 8.8C13.7673 8.8 15.2 10.2327 15.2 12C15.2 13.7673 13.7673 15.2 12 15.2C10.2327 15.2 8.8 13.7673 8.8 12C8.8 10.2327 10.2327 8.8 12 8.8ZM12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7ZM9 2L7.17 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4H16.83L15 2H9ZM12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="bonus-title">DIÁRIA DE CAPTAÇÃO</h3>
+                        <p class="bonus-desc">Equipe Profissional Local</p>
+                        <div class="bonus-check"></div>
+                    </div>
+                </div>
+
+                <div class="bonus-footer">
+                    <p class="bonus-label">INVESTIMENTO ESPECIAL</p>
+                    <div class="bonus-price-box">
+                        <span class="bonus-currency">R$</span>
+                        <span class="bonus-value">43.750</span>
+                    </div>
+                    <div class="installments-box">
+                        <span class="installment-text small">OU 12X DE <span class="highlight-gold">R$
+                                3.645,83</span></span>
+                    </div>
+                    <button class="bonus-cta" id="bonusCta">
+                        GARANTIR ESCOLHA
+                    </button>
+                    <p class="bonus-obs">*Válido apenas para fechamento imediato e escolha de 1 bônus.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Valor Protagonista (Plan C + Risco Compartilhado) -->
+        <section id="protagonist" class="slide stacked-slide protagonist-theme">
+            <div class="protagonist-container">
+                <!-- Header / Narrative -->
+                <div class="protagonist-header">
+                    <p class="protagonist-narrative">"Ok, o valor cheio pesa? Vamos viabilizar."</p>
+                    <h2 class="protagonist-headline">VALOR PROTAGONISTA</h2>
+                </div>
+
+                <!-- Cards Container -->
+                <div class="protagonist-cards">
+                    <!-- Card 1: Valor Cheio (Plan C) -->
+                    <div class="protagonist-card plan-c">
+                        <div class="p-card-header">
+                            <h3>INVESTIMENTO PADRÃO</h3>
+                            <p>Acesso Completo</p>
+                        </div>
+                        <div class="p-card-price">
+                            <span class="currency">R$</span>
+                            <span class="value">30.625</span>
+                        </div>
+                        <div class="card-installments-small">
+                            12x R$ 2.552,08
+                        </div>
+                        <ul class="p-card-features">
+                            <li>Estrutura Completa</li>
+                            <li>Equipe Dedicada</li>
+                            <li>Garantia de Entrega</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: Risco Compartilhado (The Secret Weapon) -->
+                    <div class="protagonist-card risk-shared pulsing">
+                        <div class="corner-ribbon">RECOMENDADO</div>
+                        <div class="p-card-header">
+                            <h3>RISCO COMPARTILHADO</h3>
+                            <p>Entrada Menor + Êxito</p>
+                        </div>
+                        <div class="p-card-price">
+                            <span class="currency">R$</span>
+                            <span class="value">17.700</span>
+                        </div>
+                        <div class="card-installments-small highlight">
+                            12x R$ 1.475,00
+                        </div>
+                        <div class="p-card-success-fee">
+                            <span class="plus">+</span>
+                            <span class="fee-text">FEE DE SUCESSO</span>
+                        </div>
+                        <button class="protagonist-cta">
+                            VIABILIZAR AGORA
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="protagonist-footer">
+                    <p>"Não tem como dizer não."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Eleve Start (The Foundation / Industrial) -->
+        <section id="eleve-start" class="slide stacked-slide industrial-theme">
+            <div class="start-container">
+                <div class="start-header">
+                    <h2 class="start-headline">ELEVE START</h2>
+                    <p class="start-sub">A FUNDAÇÃO ROBUSTA</p>
+                </div>
+
+                <div class="start-grid">
+                    <!-- Left: The Offer -->
+                    <div class="start-offer">
+                        <div class="technical-specs">
+                            <p>> SYSTEM.INIT(BASIC_MODE)</p>
+                            <p>> LOADING_ASSETS...</p>
+                        </div>
+                        <div class="start-price-box">
+                            <span class="currency">R$</span>
+                            <span class="value">12.250</span>
+                        </div>
+                        <div class="card-installments-mono highlight">
+                            10x R$ 1.225,00
+                        </div>
+                        <ul class="start-checklist">
+                            <li class="included">
+                                <span class="check">✓</span>
+                                <span>Identidade Visual</span>
+                            </li>
+                            <li class="included">
+                                <span class="check">✓</span>
+                                <span>Editoria de Conteúdo</span>
+                            </li>
+                            <li class="excluded">
+                                <span class="cross">✕</span>
+                                <span>Tráfego Pago (Ads)</span>
+                            </li>
+                            <li class="excluded">
+                                <span class="cross">✕</span>
+                                <span>Comunidade (Close Friends)</span>
+                            </li>
+                            <li class="excluded">
+                                <span class="cross">✕</span>
+                                <span>Funil de Vendas</span>
+                            </li>
+                        </ul>
+                        <button class="start-btn">
+                            [EXECUTE_ORDER_66]
+                        </button>
+                    </div>
+
+                    <!-- Right: The Visual (Schematic/Wireframe) -->
+                    <div class="start-visual">
+                        <div class="schematic-box">
+                            <!-- CSS-drawn wireframe or SVG -->
+                            <div class="wireframe-rect"></div>
+                            <div class="wireframe-circle"></div>
+                            <div class="wireframe-lines"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GSAP Core & ScrollTrigger -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+        <script src="main.js"></script>
+</body>
+
+</html>
